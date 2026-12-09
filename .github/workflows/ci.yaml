@@ -32,10 +32,6 @@ jobs:
         with:
           python-version: '3.13'
 
-      - name: Fetch upstream tags
-        if: github.event_name == 'release'
-        run: git fetch --tags https://github.com/IdentityPython/pysaml2.git    
-
       - name: Set up documentation dependencies
         run: make setup
 
